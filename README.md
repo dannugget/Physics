@@ -1,2 +1,1 @@
-# Physics
-Some works of physics by me.
+# Physics Project
